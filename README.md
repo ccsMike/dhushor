@@ -1,7 +1,7 @@
-# KMSFroalaEditorBundle
+# simple-http
 
 [![Package version](https://img.shields.io/packagist/v/kms/froala-editor-bundle.svg)](https://packagist.org/packages/kms/froala-editor-bundle)
-[![Build Status](https://img.shields.io/github/workflow/status/froala/KMSFroalaEditorBundle/Continuous%20Integration/master)](https://github.com/froala/KMSFroalaEditorBundle/actions?query=workflow%3A%22Continuous+Integration%22)
+[![Build Status](https://img.shields.io/github/workflow/status/froala/simple-http/Continuous%20Integration/master)](https://github.com/froala/simple-http/actions?query=workflow%3A%22Continuous+Integration%22)
 [![Downloads](https://img.shields.io/packagist/dt/kms/froala-editor-bundle.svg)](https://packagist.org/packages/kms/froala-editor-bundle)
 [![PHP Version](https://img.shields.io/packagist/php-v/kms/froala-editor-bundle.svg)](https://packagist.org/packages/kms/froala-editor-bundle)
 [![Licence](https://img.shields.io/packagist/l/kms/froala-editor-bundle.svg)](https://packagist.org/packages/kms/froala-editor-bundle)
@@ -10,18 +10,18 @@
 
 This bundle aims to easily integrate & use the Froala editor in Symfony 4.4+/5.0+.
 
-If you want to use it with Symfony < 4.3, see [v2 docs](https://github.com/froala/KMSFroalaEditorBundle/tree/v2).
+If you want to use it with Symfony < 4.3, see [v2 docs](https://github.com/froala/simple-http/tree/v2).
 v2.x is compatible with Symfony 2.x to 4.x, but some deprecations are not fixed and static files are integrated to the
 bundle.
 
-[There's also a v3 version available](https://github.com/froala/KMSFroalaEditorBundle/tree/v3) compatible
+[There's also a v3 version available](https://github.com/froala/simple-http/tree/v3) compatible
 with Symfony 4.3+/5.0+ but the form type options are not prefixed with `froala_`, which is the major reason for a v4
 of the bundle.
 
 The changelogs are available here:
 
 * [CHANGELOG-4.x.md](CHANGELOG-4.x.md)
-* [CHANGELOG-3.x.md](https://github.com/froala/KMSFroalaEditorBundle/blob/v3/CHANGELOG-3.x.md).
+* [CHANGELOG-3.x.md](https://github.com/froala/simple-http/blob/v3/CHANGELOG-3.x.md).
 
 ## Table of Contents
 
@@ -86,7 +86,7 @@ Note: if you install the bundle using Symfony Flex & accepted the recipe, you ca
 // config/bundles.php
 return [
     //..
-    KMS\FroalaEditorBundle\KMSFroalaEditorBundle::class => ['all' => true],
+    KMS\FroalaEditorBundle\simple-http::class => ['all' => true],
 ];
 ```
 
@@ -95,7 +95,7 @@ return [
 ```yaml
 # config/routes.yaml 
 kms_froala_editor:
-    resource: '@KMSFroalaEditorBundle/Resources/config/routing.yml'
+    resource: '@simple-http/Resources/config/routing.yml'
     prefix:   /froalaeditor
 ```
 
@@ -414,7 +414,7 @@ if you don't have a licence.
 
 ## Contributing
 
-Feel free to contribute, like sending [pull requests](https://github.com/froala/KMSFroalaEditorBundle/pulls) to add features/tests.
+Feel free to contribute, like sending [pull requests](https://github.com/froala/simple-http/pulls) to add features/tests.
 
 Note there are a few helpers to maintain code quality, that you can run using these commands:
 
